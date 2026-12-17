@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vinay Aggidi — Android and Flutter for banks</title>
+<meta name="description" content="Hire Vinay Aggidi for Android and Flutter. 13+ years, HDFC banking apps, both app stores. Finished MVVM core. Message on Upwork.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e1014;--bg2:#161a22;--ink:#f6f3ec;--muted:#b7b2a6;--line:#2c3240;
+  --accent:#8b9bff;--accent-ink:#10131c;
+  --model:#8b9bff;--view:#f0e2c0;--sec:#6dceb0;--vm:#f0a57c;--nav:#cbb6ff;--nat:#8ecae6;
+  --shadow:0 24px 60px #0008;--r:18px;
+  --sans:Outfit,system-ui,sans-serif;--serif:Fraunces,Georgia,serif;
+  --step:clamp(1rem,.4rem + 1.6vw,1.125rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 500px at 90% -10%,#243056 0%,transparent 55%),var(--bg);color:var(--ink);font:400 var(--step)/1.6 var(--sans)}
+a{color:var(--accent);text-underline-offset:.18em}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.5rem 1rem}
+.skip:focus{left:.5rem;z-index:9}
+.wrap{width:min(1080px,calc(100% - 2rem));margin-inline:auto}
+header{position:sticky;top:0;z-index:5;backdrop-filter:blur(14px);background:#0e1014cc;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.mark{font:600 1rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--ink)}
+.hire{display:inline-flex;align-items:center;min-height:2.2rem;padding:0 .9rem;border-radius:999px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:.9rem}
+.hire:hover{background:#fff;color:#000}
+.hero{padding:clamp(3rem,8vw,6rem) 0 2rem}
+.kicker{margin:0 0 .8rem;color:var(--accent);font:500 .8rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+h1{margin:0;max-width:18ch;font:640 clamp(2.4rem,1.2rem + 3.4vw,4.4rem)/.98 var(--serif);letter-spacing:-.03em}
+.lead{max-width:42rem;color:var(--muted);font-size:1.12rem}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;min-height:2.8rem;padding:0 1.1rem;border-radius:999px;text-decoration:none;font-weight:600}
+.btn.solid{background:var(--accent);color:var(--accent-ink)}
+.btn.solid:hover{background:#fff;color:#000}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;margin:2rem 0 0;padding:0;list-style:none}
+.facts li{border-top:1px solid var(--line);padding-top:.7rem}
+.facts strong{display:block;font:640 1.35rem/1.1 var(--serif)}
+.facts span{color:var(--muted);font-size:.88rem}
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;scroll-margin-top:5rem}
+h2{margin:0 0 .4rem;font:640 clamp(1.8rem,1.2rem + 2vw,2.5rem)/1.1 var(--serif);letter-spacing:-.02em}
+.sub{margin:0 0 1.3rem;color:var(--muted);max-width:42rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:1.15rem 1.2rem}
+.card h3{margin:.2rem 0 .35rem;font:600 1.05rem/1.3 var(--sans)}
+.card p,.card li{color:var(--muted)}
+.card ul{margin:.35rem 0 0;padding-left:1.1rem}
+.meta{margin:0;color:var(--accent);font:500 .78rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.pie-layout{display:grid;gap:1.5rem;align-items:center;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.donut{position:relative;width:min(300px,78vw);margin-inline:auto}
+.ring{aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--model) 0 30.769%,var(--view) 30.769% 53.846%,var(--sec) 53.846% 76.923%,var(--vm) 76.923% 84.615%,var(--nav) 84.615% 92.308%,var(--nat) 92.308% 100%);-webkit-mask:radial-gradient(circle,transparent 56%,#000 57%);mask:radial-gradient(circle,transparent 56%,#000 57%)}
+.hub{position:absolute;inset:0;display:grid;place-content:center;text-align:center;margin:0}
+.hub strong{font:640 2.4rem/1 var(--serif)}
+.hub span{color:var(--muted);font-size:.85rem}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.legend li{display:grid;grid-template-columns:auto 1fr auto;gap:.7rem;align-items:baseline;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.sw{width:.85rem;height:.85rem;border-radius:3px}
+.sw.model{background:var(--model)}.sw.view{background:var(--view)}.sw.sec{background:var(--sec)}
+.sw.vm{background:var(--vm)}.sw.nav{background:var(--nav)}.sw.nat{background:var(--nat)}
+.legend b{font-weight:600}
+.legend span{color:var(--muted);font-size:.92rem}
+.split{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1rem}
+.stay{border-top:3px solid var(--sec)}
+.change{border-top:3px solid var(--view)}
+.jobs{display:grid;gap:.9rem}
+.job{display:grid;gap:.15rem .1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.job h3{margin:0;font:600 1.05rem/1.3 var(--sans)}
+.when{color:var(--muted);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;color:var(--muted);font-size:.88rem}
+.close{background:linear-gradient(180deg,#1a2030,var(--bg2));border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.4rem,3vw,2rem);box-shadow:var(--shadow)}
+.close h2{max-width:18ch}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 2.2rem;color:var(--muted);font-size:.92rem}
+footer a{color:var(--ink)}
+@media(max-width:720px){
+  .bar{flex-direction:column;align-items:flex-start;padding:.75rem 0 1rem}
+  nav{gap:.35rem .85rem}
+  .hire{align-self:flex-start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="#top">Vinay Aggidi</a>
+    <nav aria-label="Page">
+      <a href="#offers">Hire for</a>
+      <a href="#work">Work</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#engage">How it starts</a>
+      <a href="#path">Experience</a>
+    </nav>
+    <a class="hire" href="https://www.upwork.com/freelancers/~01e88e57a519562da0">Hire on Upwork</a>
+  </div>
+</header>
+<main id="main">
+  <div class="hero wrap" id="top">
+    <p class="kicker">Mobile lead · Bangalore · open on Upwork</p>
+    <h1>A banking app, shipped. Not a prototype.</h1>
+    <p class="lead">I build Android and Flutter products for banks and field teams, and I lead the people who ship them. You get a lead who has already taken loans, accounts, cards, and AePS through Play and the App Store, with pinning and encrypted storage in the build.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://www.upwork.com/freelancers/~01e88e57a519562da0">Message me on Upwork</a>
+      <a class="btn ghost" href="mailto:vinayandroid90@gmail.com">vinayandroid90@gmail.com</a>
+    </div>
+    <ul class="facts">
+      <li><strong>13+ yrs</strong><span>Android, Flutter, iOS</span></li>
+      <li><strong>Team of 8</strong><span>led on the current bank app</span></li>
+      <li><strong>25 modules</strong><span>HDFC agent distribution app</span></li>
+      <li><strong>Both stores</strong><span>Play and App Store releases</span></li>
+    </ul>
+  </div>
+
+  <section id="offers">
+    <div class="wrap">
+      <h2>What clients hire me for</h2>
+      <p class="sub">Send the screens and the API. I come back with a scope. The core is already built. Your product replaces the sample widgets.</p>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">Flutter</p>
+          <h3>A production app, both platforms</h3>
+          <p>Bloc, Dio, Freezed models, go_router, and a theme that already scales from phone to desktop. One codebase for Android and iOS, then store release.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Android</p>
+          <h3>Kotlin, flavors, a real module graph</h3>
+          <p>MVVM and Clean Architecture. Compose, Coroutines, Hilt, Room. Multi-module Gradle when one app must ship as several bank products.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Security</p>
+          <h3>Hardening a bank will accept</h3>
+          <p>Certificate pinning, HMAC request signing, AES-GCM storage, RSA for sensitive fields, R8, and runtime checks for tamper, root, emulator, and hooks. Findings get closed, not written up and left open.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Field and hardware</p>
+          <h3>Offline, KYC, BLE</h3>
+          <p>Work orders that sync when the signal returns. Shop-photo KYC. Bluetooth printers and micro-ATM devices. Document scan for onboarding.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Proof, not a slide</h2>
+      <p class="sub">Shipped with Novopay for HDFC Bank, and earlier lending and enterprise apps. This page is the portfolio. The sample source stays private.</p>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">HDFC Bank · 2022–now</p>
+          <h3>Agents sell bank products in one app</h3>
+          <p>Loans, savings and current accounts, FD/RD, cards, and AePS. 25 Gradle modules, 7 flavors. Pinning, signed requests, encrypted fields, and runtime defence.</p>
+        </article>
+        <article class="card">
+          <p class="meta">HDFC Bank</p>
+          <h3>Field teams keep working offline</h3>
+          <p>Sales hierarchy, merchant visits, shop-photo KYC, and onboarding. Work orders queue and sync in the background.</p>
+        </article>
+        <article class="card">
+          <p class="meta">HDFC Bank</p>
+          <h3>The next integration starts from an SDK</h3>
+          <p>Reusable Android libraries published as AARs to Maven Central and Nexus, so a new HDFC app does not rebuild the same client.</p>
+        </article>
+        <article class="card">
+          <p class="meta">NTT Data · 2019–2022</p>
+          <h3>Staff app with real sign-on</h3>
+          <p>Okta, OneLogin, and Microsoft sign-on. BMC Helix tickets inside the app. Bluetooth contact tracing for the return to office, inside ServiceKey.</p>
+        </article>
+        <article class="card">
+          <p class="meta">MonamiTech, Dubai · 2017–2019</p>
+          <h3>UAE lending, ID in the camera</h3>
+          <p>Onboarding that scans identity documents with an OpenCV library. I also trained developers and reviewed their code.</p>
+        </article>
+        <article class="card">
+          <p class="meta">IDFC Bank · 2015–2017</p>
+          <h3>Micro ATM that prints the receipt</h3>
+          <p>Aadhaar transactions for rural and urban customers, Bluetooth invoice printing, and customer creation online or offline.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture">
+    <div class="wrap">
+      <h2>You pay for the product, not a new skeleton</h2>
+      <p class="sub">Finished MVVM core, counted by package, not by lines of code. Flutter SDK UI packages are not in the pie. Thirteen packages, six jobs. The sample screen is a vertical news feed. Your screens replace it.</p>
+      <div class="pie-layout">
+        <div class="donut">
+          <div class="ring" role="img" aria-label="Pie of 13 packages. Model and API 4, View 3, Security 3, ViewModel 1, Navigation 1, Native channel 1."></div>
+          <p class="hub"><strong>13</strong><span>packages</span></p>
+        </div>
+        <ul class="legend">
+          <li><i class="sw model" aria-hidden="true"></i><b>Model and API</b><span>4 · Freezed, JSON, Dio, Retrofit</span></li>
+          <li><i class="sw view" aria-hidden="true"></i><b>View</b><span>3 · scale, theme, platform widgets</span></li>
+          <li><i class="sw sec" aria-hidden="true"></i><b>Security</b><span>3 · AES-GCM and secure storage</span></li>
+          <li><i class="sw vm" aria-hidden="true"></i><b>ViewModel</b><span>1 · Bloc / Cubit</span></li>
+          <li><i class="sw nav" aria-hidden="true"></i><b>Navigation</b><span>1 · go_router</span></li>
+          <li><i class="sw nat" aria-hidden="true"></i><b>Native channel</b><span>1 · Pigeon</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="engage">
+    <div class="wrap">
+      <h2>How a client project starts</h2>
+      <p class="sub">Screens and brand change. Contracts stay. New widgets sit on the same cubit and the same repository boundary.</p>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">1</p>
+          <h3>You send the job</h3>
+          <p>Screens, API, and what must stay secret on the device. I reply on Upwork with what stays, what changes, and a scope.</p>
+        </article>
+        <article class="card">
+          <p class="meta">2</p>
+          <h3>Core stays</h3>
+          <p>Dio, interceptors, Freezed models, cubit, secure store, router, and theme. The composition root is where your app plugs in.</p>
+        </article>
+        <article class="card">
+          <p class="meta">3</p>
+          <h3>Widgets and API change</h3>
+          <p>Your screens replace the sample feed. The view draws state. It does not call the API. Public calls stay plaintext. Secrets are sealed with AES-GCM.</p>
+        </article>
+      </div>
+      <div class="split">
+        <article class="card stay">
+          <h3>Stays</h3>
+          <ul>
+            <li>Bloc cubit and Freezed state</li>
+            <li>Dio, Retrofit, and header interceptors</li>
+            <li>AES-256-GCM and secure storage</li>
+            <li>go_router and FlexColorScheme</li>
+            <li>Pigeon when a screen needs native code</li>
+          </ul>
+        </article>
+        <article class="card change">
+          <h3>Changes for your product</h3>
+          <ul>
+            <li>Screens, cards, and copy</li>
+            <li>Colors inside the existing theme</li>
+            <li>API models and endpoints</li>
+            <li>Which fields are sealed on device</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <p class="sub">Bangalore. B.Tech Information Technology, Jawaharlal Nehru Technological University, Gooty, 2011.</p>
+      <div class="jobs">
+        <article class="job">
+          <p class="meta">Novopay · Software development lead</p>
+          <h3>HDFC distribution, field force, and client SDKs</h3>
+          <p class="when">Bangalore · Sep 2022 – present</p>
+          <p>Lead of 8. Architecture and delivery for HDFC mobile products. Flutter on Bloc and Dio, SwiftUI where the flow is iOS-native, BLE for micro-ATM hardware, Play and App Store releases.</p>
+        </article>
+        <article class="job">
+          <p class="meta">NTT Data · Software development advisor</p>
+          <h3>SSO, BMC Helix, Bluetooth contact tracing</h3>
+          <p class="when">Bangalore · Mar 2019 – Sep 2022</p>
+        </article>
+        <article class="job">
+          <p class="meta">MonamiTech Dubai · Senior software developer</p>
+          <h3>UAE lending and document scan</h3>
+          <p class="when">Bangalore · Oct 2017 – Mar 2019</p>
+        </article>
+        <article class="job">
+          <p class="meta">Novopay · Software engineer</p>
+          <h3>IDFC Micro ATM</h3>
+          <p class="when">Bangalore · Feb 2015 – Oct 2017</p>
+        </article>
+        <article class="job">
+          <p class="meta">FlexiMc · Mobile developer</p>
+          <h3>Solar-plant monitoring over WebSocket</h3>
+          <p class="when">Bangalore · Apr 2014 – Feb 2015</p>
+        </article>
+        <article class="job">
+          <p class="meta">Teclever · Member technical staff</p>
+          <h3>Android features in Java</h3>
+          <p class="when">Bangalore · Mar 2013 – Apr 2014</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <h2>Stack clients can search</h2>
+      <ul class="tags">
+        <li>Kotlin</li><li>Java</li><li>Flutter</li><li>Dart</li><li>SwiftUI</li>
+        <li>MVVM</li><li>Clean Architecture</li><li>Jetpack Compose</li><li>Coroutines</li>
+        <li>Hilt</li><li>Retrofit</li><li>Room</li><li>Bloc</li><li>Dio</li>
+        <li>OWASP MASVS</li><li>SSL pinning</li><li>AES-GCM</li><li>RASP</li>
+        <li>Play Console</li><li>App Store</li><li>BLE</li><li>Okta</li><li>OneLogin</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="close">
+        <p class="kicker">Upwork</p>
+        <h2>Send the brief. I answer with a scope.</h2>
+        <p class="lead">Best fit: a fintech or field app that has to survive a bank review, or a Flutter build that should not be thrown away after the MVP.</p>
+        <div class="cta">
+          <a class="btn solid" href="https://www.upwork.com/freelancers/~01e88e57a519562da0">Open my Upwork profile</a>
+          <a class="btn ghost" href="mailto:vinayandroid90@gmail.com">Email instead</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Vinay Aggidi · Bangalore 560100 · <a href="mailto:vinayandroid90@gmail.com">vinayandroid90@gmail.com</a> · <a href="https://www.upwork.com/freelancers/~01e88e57a519562da0">Upwork</a></p>
+    <p>This page is the public portfolio. The sample source stays private.</p>
+  </div>
+</footer>
+</body>
+</html>
