@@ -53,6 +53,11 @@ h2{margin:0 0 .4rem;font:640 clamp(1.8rem,1.2rem + 2vw,2.5rem)/1.1 var(--serif);
 .meta{margin:0;color:var(--accent);font:500 .78rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase}
 .close{background:linear-gradient(180deg,#1a2030,var(--bg2));border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.4rem,3vw,2rem);box-shadow:var(--shadow)}
 .close h2{max-width:22ch}
+.phones{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem;margin:0;padding:0;list-style:none}
+.phone{width:min(240px,78vw);margin:0}
+.bezel{background:#05060a;border:1px solid #3a4154;border-radius:28px;padding:8px;box-shadow:var(--shadow)}
+.bezel img{width:100%;height:auto;border-radius:20px;display:block}
+.phone figcaption{margin:.65rem 0 0;text-align:center;color:var(--muted);font-size:.92rem}
 footer{border-top:1px solid var(--line);padding:1.5rem 0 2.2rem;color:var(--muted);font-size:.92rem}
 footer a{color:var(--ink)}
 @media(max-width:720px){
@@ -69,6 +74,7 @@ footer a{color:var(--ink)}
   <div class="wrap bar">
     <a class="mark" href="#top">Vinay Aggidi</a>
     <nav aria-label="Page">
+      <a href="#screens">Screens</a>
       <a href="#work">What I do</a>
       <a href="https://vinayandroid90-stack.github.io/headlines/">App</a>
       <a href="#contact">Open roles</a>
@@ -86,6 +92,42 @@ footer a{color:var(--ink)}
       <a class="btn ghost" href="mailto:vinayandroid90@gmail.com">vinayandroid90@gmail.com</a>
     </div>
   </div>
+
+  <section id="screens">
+    <div class="wrap">
+      <h2>The app on a phone</h2>
+      <p class="sub">Headlines, the vertical reader. These screens are from the live Flutter app. The same UI ships for Android and iOS.</p>
+      <ul class="phones">
+        <li>
+          <figure class="phone">
+            <div class="bezel">
+              <img src="screenshots/phone-latest.png" width="390" height="844" alt="Headlines Latest feed. A CodeNewbie podcast story with a cover image, source, date, and bookmark.">
+            </div>
+            <figcaption>Latest</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="phone">
+            <div class="bezel">
+              <img src="screenshots/phone-flutter.png" width="390" height="844" alt="Headlines Flutter tag. A story about challenge links, with the Flutter chip selected.">
+            </div>
+            <figcaption>Flutter</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="phone">
+            <div class="bezel">
+              <img src="screenshots/phone-android.png" width="390" height="844" alt="Headlines Android tag. A story about an Android app that hides letters inside photos.">
+            </div>
+            <figcaption>Android</figcaption>
+          </figure>
+        </li>
+      </ul>
+      <div class="cta">
+        <a class="btn ghost" href="https://vinayandroid90-stack.github.io/headlines/">Open the live app</a>
+      </div>
+    </div>
+  </section>
 
   <section id="work">
     <div class="wrap">
